@@ -1,0 +1,1156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+div.mydiv {
+  display: flex;
+  justify-content: space-between;
+  /* gap: 30px; */
+}
+
+nav {
+  /* margin-right: 11%;
+  margin-left: 11%; */
+  /* padding-top: 10x; */
+  padding: 0 11%;
+  /* padding-bottom: 20px; */
+  /* border-bottom: 1px solid black; */
+  /* position: static; */
+
+  position: sticky; /* Keeps it at the top when scrolling */
+  top: 0; /* Pins it exactly to the top edge */
+  left: 0;
+  width: 100%; /* Makes sure it stretches all the way across */
+  background-color: #ffffff; /* Gives it a solid background so text underneath doesn't bleed through */
+  z-index: 9999; /* Ensures the header stays on top of all page content */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Optional: adds a soft shadow below the navbar */
+}
+
+a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
+  color: rgb(8, 31, 137);
+}
+
+.space {
+  justify-content: space-between;
+  /* word-spacing: 10px; */
+  color: #6b6b6b;
+  text-transform: capitalize;
+  /* word-spacing: 30px; */
+  padding-top: 20px;
+  padding-bottom: 10px;
+  display: flex;
+  gap: 20px;
+}
+.mya {
+  text-decoration: none;
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
+  color: rgb(8, 31, 137);
+}
+
+/* Keep the nav groups standing side-by-side */
+.space {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Adjust spacing between nav items here */
+}
+
+/* Base anchor for the dropdown position */
+.nav-group {
+  position: relative;
+}
+
+/* Hide menu by default and fix position */
+.nav-group .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* Places it right below the link */
+  left: 0; /* Aligns it to the left side of the link */
+  z-index: 1000;
+  margin-top: 0;
+
+  /* This adds the blue line to the top */
+  border-top: 4px solid #0056b3;
+}
+
+/* Open menu when hovering over the group container */
+.nav-group:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 28px;
+  color: rgb(0, 0, 0);
+}
+
+.aborder {
+  border-top: 2px solid #050754;
+}
+.bannerdiv {
+  padding: 10px 0 0 0;
+}
+.banner1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 70.4px;
+  color: rgb(0, 14, 66);
+  margin-top: 70px;
+  padding-right: 50x;
+}
+.myban {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 10%;
+  /* padding-top: 50px; */
+  /* padding: 60px 0; */
+  margin-bottom: 55px;
+}
+
+.mybantex {
+  padding-top: 10px;
+}
+/* .myban {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 10%;
+  margin-left: 10%;
+  height: 150px;
+} */
+.bantext {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28.8px;
+  color: rgb(71, 71, 71);
+}
+.bannerbutton {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 23.8px;
+  color: rgb(255, 255, 255);
+  background-color: rgb(0, 14, 66);
+
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 8px;
+}
+.h2afterbanner {
+  font-family: Arial, Lucida, sans-serif;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 50.4px;
+  color: rgb(5, 7, 84);
+  margin-left: 10%;
+  padding-bottom: 20px;
+}
+
+.display {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  padding: 0 10%;
+}
+
+.card {
+  flex: 1;
+}
+
+.card img {
+  width: 100%;
+  /* height: 250px; */
+  object-fit: cover;
+  display: block;
+}
+
+.card p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 23.1px;
+  color: rgb(102, 102, 102);
+}
+.cardh3 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: rgb(0, 14, 84);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.asection {
+  /* font-family: Poppins, Helvetica, Arial, Lucida, sans-serif; */
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 27.2px;
+  color: rgb(38, 54, 78);
+
+  /* margin-top: 50px; */
+}
+.tabsec {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  padding: 0 10%;
+  padding-top: 50px;
+}
+.thd {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 25.2px;
+  color: rgb(51, 51, 51);
+}
+.thd th {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 25.2px;
+  color: rgb(51, 51, 51);
+}
+.tabspan {
+  font-family: Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 28px;
+  color: rgb(102, 102, 102);
+}
+td {
+  padding-right: 15px;
+  padding-top: 15px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid blue;
+}
+th {
+  text-align: left;
+}
+.tabsec div {
+  width: 100%;
+  /* height: 250px; */
+  object-fit: cover;
+  display: block;
+  flex: 1;
+}
+.hsec {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 57.6px;
+  color: rgb(51, 51, 51);
+  margin-top: 150px;
+  margin-left: 10%;
+
+  /* width: 40%; */
+}
+.secdiv {
+  /* padding: 0 10%; */
+  padding-top: 50px;
+
+  display: flex;
+  /* gap: 250px; */
+  margin: 0 10%;
+  /* margin-left: 150px; */
+  justify-content: space-between;
+  flex-wrap: wrap;
+  /* display: grid; */
+}
+.hsec p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28.8px;
+  color: rgb(102, 102, 102);
+  margin-bottom: 15px;
+}
+.hsec a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 23.8px;
+  color: rgb(2, 32, 137);
+}
+.secdiv p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28.8px;
+  color: rgb(102, 102, 102);
+  margin-bottom: 15px;
+}
+.secdiv a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 23.8px;
+  color: rgb(2, 32, 137);
+}
+.divs2 {
+  border: 1px solid black;
+  flex-wrap: wrap;
+  /* display: flex !important; */
+  /* width: 500px; */
+  /* width: 100%; */
+}
+.divs {
+  height: 600px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #d5e9f2;
+  padding: 50px 50px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+  box-shadow: 2px 3px 5px #d5e9f2;
+}
+
+.divs3 {
+  height: 600px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #d5e9f2;
+  padding: 50px 50px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+  box-shadow: 2px 3px 5px #d5e9f2;
+}
+.divs4 {
+  height: 600px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #dfd5e8;
+  padding: 50px 50px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.div1class {
+  /* background-color: blue; */
+
+  height: 200px;
+}
+.divs3 img {
+  border-radius: 20px;
+  width: 100%;
+  /* height: fit-content; */
+}
+.divs3 h4 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgba(0, 0, 0, 0.83);
+}
+.divs3 span {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgb(255, 102, 0);
+}
+.divs3 p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 25.2px;
+  color: rgb(0, 0, 0);
+}
+.divs4 {
+  height: 600px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #d5e9f2;
+  padding: 50px 50px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.divs4 {
+  /* background-color: blue; */
+
+  height: 200px;
+}
+.divs4 img {
+  border-radius: 20px;
+  width: 100%;
+  /* height: fit-content; */
+}
+.divs4 h4 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgba(0, 0, 0, 0.83);
+}
+.divs4 span {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgb(255, 102, 0);
+}
+.divs4 p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 25.2px;
+  color: rgb(0, 0, 0);
+}
+
+.secdiv .divs2 {
+  height: 600px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #eeefbd;
+  padding: 50px 50px;
+  margin-top: -170px;
+}
+
+.secdiv .divs3 {
+  height: 650px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #e0d5c0;
+  padding: 50px 50px;
+  /* margin-top: -10px; */
+}
+
+.secdiv .divs4 {
+  height: 750px;
+  width: 500px;
+  border-radius: 15px;
+  background-color: #dfd5e8;
+  padding: 50px 50px;
+  margin-top: -190px;
+  border: 1px solid black;
+}
+
+.maindiv {
+  display: flex !important;
+}
+.div1class {
+  /* background-color: blue; */
+
+  height: 200px;
+}
+.div1class img {
+  border-radius: 20px;
+  width: 100%;
+  /* height: fit-content; */
+}
+.div1class h4 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgba(0, 0, 0, 0.83);
+}
+.div1class span {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgb(255, 102, 0);
+}
+.div1class p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 25.2px;
+  color: rgb(0, 0, 0);
+}
+.div2class {
+  background-color: #eeefbd;
+  /* flex: 1; */
+}
+.div2class img {
+  border-radius: 20px;
+  width: 100%;
+  /* height: fit-content; */
+}
+.div2class h4 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgba(0, 0, 0, 0.83);
+}
+.div2class span {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 45px;
+  color: rgb(255, 102, 0);
+}
+.div2class p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 25.2px;
+  color: rgb(0, 0, 0);
+}
+.alum {
+  margin: 0 10%;
+  margin-top: 150px;
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 32.4px;
+  color: rgb(51, 51, 51);
+  width: 40%;
+}
+
+.seclogo {
+  display: flex;
+  flex-direction: row;
+  /* Essential to let items move to row 2 */
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 10px;
+  margin: 0 10%;
+
+  /* display: grid;
+  grid-template-columns: repeat(4, ifr);
+  grid-template-rows: repeat(2, auto); */
+  /* flex-direction: row; */
+  /* margin: 0 10%; */
+  /* flex-wrap: wrap */
+}
+.logos img {
+  padding: 20px;
+  /* margin: 10px; */
+}
+/* .seclogo img{
+  width: 200px;
+  height: 100px;
+} */
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  /* Essential to let items move to row 2 */
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.item {
+  /* 25% width minus gap sharing calculation */
+  flex: 0 0 calc(25% - 7.5px);
+  box-sizing: border-box;
+  background-color: #2ecc71;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.logos div {
+  /* flex: 0 0 calc(25% - 7.5px); */
+  box-sizing: border-box;
+  background-color: #2ecc71;
+  /* padding: 20px; */
+  color: white;
+  text-align: center;
+  /* justify-content: space-evenly ; */
+  /* flex-direction: row; */
+}
+.sd {
+  height: 400px;
+  width: 100%;
+  border-color: 1px solid black;
+  /* overlay: #000442; */
+  /* background-color: rgba(7, 53, 79, 0.972); */
+  background: linear-gradient(to right, #2b0230, #0c0d48);
+  background-image: url("./assets/images/DSC_9054-scaled.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+}
+/* .sd img {
+  width: 100%;
+  height: 400px; */
+/* justify-content: center; */
+/* padding-top: 20px;
+} */
+.innerdiv {
+  width: 50%;
+  margin: 0 10%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background-color: yellow;
+  border: 1px solid black;
+}
+.frame {
+  /* padding-top: 30px; */
+
+  position: relative;
+  width: 35%;
+  height: 200px;
+  padding-bottom: 56.25%; /* Math: (9 / 16) * 100% creates a 16:9 box */
+  overflow: hidden;
+}
+.frame iframe {
+  border-radius: 5px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.sidediv {
+  width: 50%;
+  height: 300px;
+  background-color: yellow;
+  border-color: white;
+}
+
+/* .sec2head {
+  width: 40%;
+} */
+
+.newsd {
+  height: 450px;
+  /* width: 100%; */
+  /* border-color: 1px solid black; */
+  /* overlay: #000442; */
+  /* background-color: rgba(7, 53, 79, 0.972); */
+  /* background-image: linear-gradient(to right, #943a89, #000108ee); */
+  background-image:
+    linear-gradient(to right, #2a1072, #010525ee),
+    url("./assets/images/DSC_9054-scaled.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+  display: flex;
+}
+.fma {
+  margin-left: 10%;
+  height: 450px;
+  flex-wrap: wrap;
+  width: 30%;
+  /* background-color: rgba(255, 255, 255, 0.192); */
+  padding-top: 70px;
+}
+.fma div {
+  border-radius: 50px;
+  height: 200px;
+  width: 400px;
+  /* height: 200px; */
+  /* align-items: center; */
+  /* padding-bottom: 56.25%; Math: (9 / 16) * 100% creates a 16:9 box */
+  /* overflow: hidden; */
+}
+.fma iframe {
+  width: 100%;
+  height: 100%;
+  border: none; /* Prevents unwanted scrollbars or layout gaps */
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.fmaa {
+  padding-top: 60px;
+  padding-left: 60px;
+
+  margin-right: 10%;
+  height: 400px;
+  flex-wrap: wrap;
+  width: 50%;
+  /* background: linear-gradient(to-right, ); */
+  /* background-color: #040513; */
+}
+.fmaa h1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 57.6px;
+  color: rgb(255, 255, 255);
+}
+.fmaa p {
+  padding-top: 10px;
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 28.8px;
+  color: rgb(255, 255, 255);
+}
+.logobutton {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 23.8px;
+  color: rgb(255, 255, 255);
+  background-color: #00208a;
+
+  padding-right: 25px;
+  padding-left: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 50px;
+}
+.testimony {
+  margin: 70px 10%;
+}
+.testimony h1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 57.6px;
+  color: rgb(51, 51, 51);
+}
+.testimony p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22.4px;
+  color: rgb(71, 71, 71);
+}
+.testsec {
+  /* margin: 0 10%; */
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 20px;
+}
+.testsec div {
+  width: 100%;
+  height: 200px;
+}
+.testsec1 {
+  margin-left: 10%;
+  flex-wrap: wrap;
+  background-color: #00208a;
+}
+.testsec2 {
+  flex-wrap: wrap;
+  background-color: yellow;
+}
+.testsec3 {
+  margin-right: 10%;
+  flex-wrap: wrap;
+  background-color: red;
+}
+.study {
+  margin: 50px 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  /* padding-top: 20px; */
+  /* gap: 30px; */
+}
+.whystudy h1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 45.6px;
+  color: rgb(51, 51, 51);
+  margin-top: 20px;
+}
+.secdivide {
+  margin-left: 10%;
+  width: 53%;
+  height: 400px;
+  /* border: 1px solid black; */
+  flex-wrap: wrap;
+}
+.sec2divide {
+  margin-right: 10%;
+  width: 24%;
+  height: 850px;
+  /* border: 1px solid black; */
+  flex-wrap: wrap;
+  background-image: url("./assets/images/conference_image_15.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: darken;
+}
+.inn {
+  width: 100%;
+  /* background-color: blue; */
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.inn1 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: green; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn2 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: yellow; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn3 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: green; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn4 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: yellow; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn5 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: green; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn6 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: yellow; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn7 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: green; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn8 {
+  /* flex-wrap: wrap; */
+  /* height: 50px; */
+  /* background-color: yellow; */
+  width: 46%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+  padding: 20px;
+  /* flex: 1; */
+}
+.inn h5 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  color: rgb(51, 51, 51);
+}
+.inn span {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 23.1px;
+  color: rgb(102, 102, 102);
+}
+.faq {
+  width: 100%;
+  display: flex;
+  padding: 50px 10%;
+  background-color: #090326;
+  /* height: 400px; */
+  justify-content: space-between;
+  gap: 10px;
+}
+.faq1 {
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100px;
+  /* background-color: yellow; */
+  padding: 50px 0;
+}
+.faq2 {
+  flex-wrap: wrap;
+  width: 100%;
+  margin-top: 50px;
+
+  /* height: 100px;
+  /* background-color: white;  */
+}
+.faq h5 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 10px;
+}
+.faq h3 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 40px;
+  font-weight: 550;
+  line-height: 46.8px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 50px;
+}
+.faq a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 34px;
+  color: rgb(208, 167, 63);
+}
+.faq2 th {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  color: rgb(211, 155, 0);
+}
+.faq2 td {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26.4px;
+
+  border-bottom: 3px solid rgb(211, 155, 0);
+  /* border-style: solid; */
+  color: rgba(255, 255, 255, 0.8);
+  /* margin-bottom: 10px; */
+}
+.getstarted {
+  padding-bottom: 100px;
+  padding-top: 50px;
+  padding-left: 10%;
+  background-color: #000b3f;
+  /* height: 400px; */
+}
+.getstarted p {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+}
+.getstarted h1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 67.2px;
+  color: rgb(255, 255, 255);
+  margin-bottom: 20px;
+}
+
+.getstarted span {
+  margin-bottom: 100px;
+}
+.getstarted span {
+  color: rgb(255, 255, 255);
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 21px;
+}
+.latestnews {
+  padding-top: 10px;
+  padding-bottom: 30px;
+  margin-left: 10%;
+  margin-right: 10%;
+  /* border: 1px solid black;
+  height: 700px; */
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.latestnews div {
+  /* border: 1px solid black; */
+  flex-wrap: wrap;
+  flex: 1;
+  margin-top: 70px;
+}
+.latestnews h1 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 48px;
+  color: rgb(0, 0, 0);
+}
+.ldiv2 {
+  justify-content: right;
+  position: relative;
+}
+.ldiv2 button {
+  position: absolute;
+  right: 0; /* Aligns it flush with the right edge */
+  top: 0;
+  border: none;
+  border-radius: 50px;
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 23.8px;
+  color: rgb(255, 255, 255);
+  background-color: #00208a;
+
+  padding-right: 25px;
+  padding-left: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  /* margin-top: 25px; */
+  border: none;
+  border-radius: 50px;
+  /* flex-direction: ; */
+}
+.news {
+  /* border: 1px solid black; */
+  margin: 0 10%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  background-color: #f0f1ff;
+}
+.news div {
+  /* border: 1px solid black; */
+  /* height: 200px; */
+  width: 100%;
+  background-color: white;
+}
+.news img {
+  width: 100%;
+  height: 200px;
+}
+.news1 {
+  flex-wrap: wrap;
+
+  /* width: ; */
+}
+.news2 {
+  flex-wrap: wrap;
+  /* width: ; */
+}
+.news3 {
+  flex-wrap: wrap;
+  /* width: ; */
+}
+.innertext {
+  padding: 20px 15px;
+  /* border: 1px solid black; */
+  width: 100%;
+  /* height: 200px; */
+}
+.inntext {
+  font-family: Roboto, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 25.6px;
+  color: rgb(0, 0, 0);
+}
+.inntext2 {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 25.2px;
+  color: rgb(102, 102, 102);
+}
+.p {
+  /* margin-top: 10px; */
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 21.6px;
+  color: #f99b87;
+}
+.lastsec {
+  margin: 0 10%;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 100px 0;
+  /* border-bottom: none; */
+}
+.lastsec td {
+  border-bottom: none;
+}
+.lastsec div {
+  width: 100%;
+  /* height: 500px; */
+  /* border: 1px solid black; */
+  flex-wrap: wrap;
+  /* margin: 50px 0; */
+}
+
+.ldiv1 {
+  /* margin-top: 10px; */
+}
+.latestbutton {
+}
+.lastsec b {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22.4px;
+  color: rgb(51, 51, 51);
+}
+.d1 h3,
+th {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 22.8px;
+  /* color: #02208a; */
+}
+.d1 a {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22.4px;
+  color: rgb(46, 163, 242);
+}
+.lastsec a {
+  text-decoration: none;
+}
+footer b {
+  font-family: Poppins, Helvetica, Arial, Lucida, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 22.4px;
+  color: rgb(255, 255, 255);
+}
+footer div {
+  background-color: #050044;
+  width: 100%;
+  padding-left: 12%;
+  padding-top: 20px;
+}
